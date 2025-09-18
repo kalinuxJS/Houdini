@@ -1,0 +1,28 @@
+:root {
+  --wave-color: blue;
+  --wave-height: 20;
+  --wave-frequency: 0.01;
+}
+
+.wave-background {
+  width: 100%;
+  height: 200px;
+  background-image: paint(wavyBackground);
+  --wave-color: blue;
+  --wave-height: 20;
+  --wave-frequency: 0.01;
+  border: 1px solid #ccc;
+  /* 添加边框以便看到元素 */
+}
+
+
+.wave-background2 {
+  width: 30%;
+  height: 100px;
+  background-image: paint(wavyBackground);
+  --wave-color: green;
+  --wave-height: 20;
+  --wave-frequency: 0.01;
+  border: 1px solid #ccc;
+  /* 添加边框以便看到元素 */
+}
